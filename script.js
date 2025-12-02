@@ -28,10 +28,8 @@ const checkboxPullLine = document.querySelector('.checkbox-pull-line');
 const checkboxPullCircle = document.querySelector('.checkbox-pull-circle');
 const btnPullLine = document.querySelector('.submit-btn-connector');
 const btnHandlerCircle = document.querySelector('.submit-btn-circle');
-
 const spiralContainer = document.querySelector('.spiral-container');
 const weightBigContainer = document.querySelector('.weight-big-container');
-
 const scalesContainer = document.querySelector('.scales-container');
 const scalesLine = document.querySelector('.scales-moving-line');
 const weightBig = document.querySelector('.weight-big');
